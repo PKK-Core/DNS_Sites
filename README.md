@@ -3,6 +3,7 @@ List of DNS sites
 
 Top DNS Options for Android<br>
 | DNS Provider	 | Private DNS Hostname      |	Best For<br>
+| --- | --- | --- |
 | AdGuard DNS	   | dns.adguard-dns.com	     |  Hassle-free, system-wide ad blocking<br>
 | NextDNS	       | abc123.dns.nextdns.io	   |  Custom blocklists & strict privacy<br>
 | Control D	     | p2.freedns.controld.com	 |  Aggressive blocking & no-log privacy<br>
